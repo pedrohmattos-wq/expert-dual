@@ -1,5 +1,6 @@
 [html,css-wesley-20260924T160543Z-1-001 (2).zip](https://github.com/user-attachments/files/34422392/html.css-wesley-20260924T160543Z-1-001.2.zip)
-# expert-trio
+
+# expert-dual
 nome do site: SAIDEIRA
 
 objetivo: Como digitalizar o processo de registro e autorização de saída antecipada de alunos?
