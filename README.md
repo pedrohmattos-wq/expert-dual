@@ -1,10 +1,6 @@
 
 [html,css-wesley.zip](https://github.com/user-attachments/files/35472832/html.css-wesley.zip)
 
-pega logo essa merda aí predo
-[AulaArray.zip](https://github.com/user-attachments/files/35698123/AulaArray.zip)
-
-
 
 # expert-dual
 nome do site: SAIDEIRA
